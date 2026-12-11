@@ -1,0 +1,753 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krushna Shinde | Personal Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf9f6;
+    color: #333;
+    line-height: 1.7;
+}
+
+/* Navigation Bar */
+
+header {
+    background-color: #fff;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #e8e5dd;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #496354;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    margin-left: 25px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #617c69;
+}
+
+/* Home Section */
+
+.home {
+    min-height: 550px;
+    padding: 80px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: #f0eee6;
+}
+
+.home-text {
+    max-width: 550px;
+}
+
+.home-text h4 {
+    color: #718675;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.home-text h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #344c3e;
+    margin-bottom: 20px;
+}
+
+.home-text p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #617c69;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.button:hover {
+    background-color: #405b49;
+}
+
+/* Laptop Illustration */
+
+.home-image {
+    width: 320px;
+    height: 360px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.laptop-art {
+    width: 100%;
+    text-align: center;
+}
+
+.laptop-screen {
+    background: #344c3e;
+    padding: 12px;
+    border: 5px solid #617c69;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(52, 76, 62, 0.15);
+}
+
+.screen-top {
+    display: flex;
+    justify-content: flex-start;
+    color: #e8e5dd;
+    font-size: 10px;
+    padding: 5px;
+}
+
+.screen-content {
+    background: #faf9f6;
+    height: 175px;
+    display: flex;
+    gap: 12px;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.mini-sidebar {
+    width: 25%;
+    background: #dce5d9;
+    border-radius: 4px;
+}
+
+.mini-page {
+    flex: 1;
+    padding: 10px;
+}
+
+.mini-heading {
+    width: 75%;
+    height: 13px;
+    background: #617c69;
+    border-radius: 3px;
+}
+
+.mini-line {
+    width: 95%;
+    height: 6px;
+    background: #d8d5cc;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.mini-line-short {
+    width: 60%;
+}
+
+.mini-boxes {
+    display: flex;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.mini-boxes span {
+    flex: 1;
+    height: 35px;
+    background: #dce5d9;
+    border-radius: 5px;
+}
+
+.laptop-base {
+    width: 115%;
+    height: 12px;
+    background: #78927c;
+    margin-left: -7.5%;
+    border-radius: 3px 3px 12px 12px;
+}
+
+.laptop-art p {
+    color: #718675;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+/* Common Section */
+
+section {
+    padding: 75px 10%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 32px;
+    color: #405b49;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #777;
+}
+
+/* About Section */
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.about-image img {
+    width: 300px;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.about-content h2 {
+    font-size: 30px;
+    color: #405b49;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* Skills Section */
+
+.skills-section {
+    background-color: #f0eee6;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill-box {
+    background-color: white;
+    padding: 20px 35px;
+    border: 1px solid #e5e2d9;
+    border-radius: 8px;
+    color: #496354;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.skill-box:hover {
+    background-color: #617c69;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* Projects Section */
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background-color: white;
+    border: 1px solid #e5e5dd;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+}
+
+.project-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    color: #405b49;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Contact Section */
+
+.contact-section {
+    background-color: #f0eee6;
+}
+
+.contact-form {
+    max-width: 800px;
+    margin: auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 10px;
+    border: 1px solid #e5e2d9;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 7px;
+    color: #405b49;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #d8d5cc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    height: 155px;
+    resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 1px solid #617c69;
+}
+
+/* Footer */
+
+footer {
+    background-color: #405b49;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 850px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 8px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .home-text h1 {
+        font-size: 38px;
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .project-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    .home {
+        padding: 55px 7%;
+    }
+
+    .home-text h1 {
+        font-size: 32px;
+    }
+
+    .home-image {
+        width: 240px;
+        height: 280px;
+    }
+
+    section {
+        padding: 55px 7%;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<header>
+    <div class="logo">My Portfolio.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Home Section -->
+
+<section class="home" id="home">
+
+    <div class="home-text">
+
+        <h4>WELCOME TO MY PORTFOLIO</h4>
+
+        <h1>Hello, I'm Krushna Shinde</h1>
+
+        <p>
+            I am a passionate college student interested in
+            technology, creativity and web development.
+            I enjoy learning new things and creating beautiful
+            and meaningful digital experiences.
+        </p>
+
+        <a href="#about" class="button">Explore More</a>
+
+    </div>
+
+    <!-- Laptop Illustration -->
+
+    <div class="home-image">
+
+        <div class="laptop-art">
+
+            <div class="laptop-screen">
+
+                <div class="screen-top">
+                    <span>● ● ●</span>
+                </div>
+
+                <div class="screen-content">
+
+                    <div class="mini-sidebar"></div>
+
+                    <div class="mini-page">
+
+                        <div class="mini-heading"></div>
+
+                        <div class="mini-line"></div>
+
+                        <div class="mini-line mini-line-short"></div>
+
+                        <div class="mini-boxes">
+                            <span></span>
+                            <span></span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="laptop-base"></div>
+
+            <p>CREATING SOMETHING NEW</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- About Section -->
+
+<section id="about">
+
+    <div class="section-heading">
+        <h2>About Me</h2>
+        <p>Know more about my background and interests.</p>
+    </div>
+
+    <div class="about">
+
+        <div class="about-image">
+            <img
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f..."
+                alt="People working together">
+        </div>
+
+        <div class="about-content">
+
+            <h2>A Little About Myself</h2>
+
+            <p>
+                Hello! I am a student who loves exploring
+                the world of technology and innovation.
+                I have a keen interest in programming,
+                website designing and creative activities.
+            </p>
+
+            <p>
+                I believe in continuous learning and
+                improving my knowledge. My aim is to
+                develop useful skills and work on
+                interesting projects.
+            </p>
+
+            <p>
+                Apart from academics, I enjoy discovering
+                new ideas and learning about modern technology.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Skills Section -->
+
+<section class="skills-section" id="skills">
+
+    <div class="section-heading">
+
+        <h2>My Skills</h2>
+
+        <p>Some of the skills and technologies I am learning.</p>
+
+    </div>
+
+    <div class="skills">
+
+        <div class="skill-box">HTML</div>
+
+        <div class="skill-box">CSS</div>
+
+        <div class="skill-box">MS Excel</div>
+
+        <div class="skill-box">Communication</div>
+
+        <div class="skill-box">Problem Solving</div>
+
+        <div class="skill-box">Creativity</div>
+
+    </div>
+
+</section>
+
+<!-- Projects Section -->
+
+<section id="projects">
+
+    <div class="section-heading">
+
+        <h2>My Projects</h2>
+
+        <p>Take a look at some of my creative work.</p>
+
+    </div>
+
+    <div class="project-container">
+
+        <!-- Project 1 -->
+
+        <div class="project-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c..."
+                alt="Website Design">
+
+            <div class="project-info">
+
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    A personal website designed using
+                    HTML and CSS to showcase my profile,
+                    skills and achievements.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Project 2 -->
+
+        <div class="project-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71"
+                alt="Analytics Dashboard">
+
+            <div class="project-info">
+
+                <h3>Student Dashboard</h3>
+
+                <p>
+                    A student performance dashboard
+                    designed to organize and display
+                    academic information.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- Project 3 -->
+
+        <div class="project-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+                alt="Web Development">
+
+            <div class="project-info">
+
+                <h3>Web Design</h3>
+
+                <p>
+                    A simple and creative website focusing
+                    on attractive layouts and user-friendly
+                    design.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Contact Section -->
+
+<section class="contact-section" id="contact">
+
+    <div class="section-heading">
+
+        <h2>Contact Me</h2>
+
+        <p>Feel free to get in touch with me.</p>
+
+    </div>
+
+    <div class="contact-form">
+
+        <form onsubmit="event.preventDefault(); alert('Thank you for your message!');">
+
+            <label>Your Name</label>
+
+            <input
+                type="text"
+                placeholder="Enter your name"
+                required>
+
+            <label>Email Address</label>
+
+            <input
+                type="email"
+                placeholder="Enter your email"
+                required>
+
+            <label>Subject</label>
+
+            <input
+                type="text"
+                placeholder="Enter subject">
+
+            <label>Your Message</label>
+
+            <textarea
+                placeholder="Write your message"
+                required></textarea>
+
+            <button type="submit" class="button">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <p>Designed by Krushna Shinde</p>
+
+    <p>
+        © 2026 My Personal Portfolio. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
